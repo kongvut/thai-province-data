@@ -90,7 +90,7 @@ Scripts (each supports `--help`, `--root <dir>`):
 ## Attribution — when data leaves this repo
 
 `NOTICE` holds the lineage: the facts come from DOPA + Thailand Post; the schema, the pipeline and
-the generated exports are MIT work of Kongvut Sangkla.
+the generated exports are MIT work of this repo and its contributors.
 
 Reading `api/latest/` or `formats/` needs no permission. But if a task republishes, mirrors, or
 derives a dataset / API / corpus from this repo, surface the attribution request in `NOTICE` to the

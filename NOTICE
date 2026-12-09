@@ -13,7 +13,7 @@ them again.
 
 The JSON Schema (`data/spec/`), the pipeline (`scripts/`), the CI workflow, the
 nested `name` / `prefix` schema design, and the generated exports (`formats/`,
-`api/`) are the work of Kongvut Sangkla and are released under the
+`api/`) are the work of this repository and its contributors, released under the
 [MIT License](LICENSE). The MIT notice must be preserved in copies or
 substantial portions of that work.
 
@@ -29,8 +29,8 @@ say where it came from — link to
 as the underlying sources.
 
 This is a request, not a legal obligation: the facts are public and the schema
-is a design anyone could have drawn. But the schema and the tooling are
-someone's work, and a link back costs nothing.
+is a design anyone could have drawn. But the schema and the tooling are this
+repository's work, and a link back costs nothing.
 
 This notice travels with the repository — check the repository for the current
 version.

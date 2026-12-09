@@ -228,7 +228,7 @@ Per-script details: [scripts/readme.md](scripts/readme.md)
 
 The underlying data comes from official sources — **กรมการปกครอง** (DOPA) and **ไปรษณีย์ไทย** (Thailand Post)
 
-The schema, pipeline, CI and every format export are the work of Kongvut Sangkla. If you build on it, cite [thai-province-data](https://github.com/kongvut/thai-province-data) — details in [NOTICE](NOTICE) · licence in [LICENSE](LICENSE)
+The schema, pipeline, CI and every format export are the work of this repo and its contributors. If you build on it, cite [thai-province-data](https://github.com/kongvut/thai-province-data) — details in [NOTICE](NOTICE) · licence in [LICENSE](LICENSE)
 
 ## History
 

@@ -228,7 +228,7 @@ python3 scripts/make.py
 
 ข้อมูลดิบมาจาก **กรมการปกครอง** (DOPA) และ **ไปรษณีย์ไทย** — เป็นข้อมูลทางการ
 
-schema, pipeline, CI และ export ทุก format เป็นงานของ Kongvut Sangkla · นำไปใช้ต่อ กรุณาอ้างอิง [thai-province-data](https://github.com/kongvut/thai-province-data) — รายละเอียดใน [NOTICE](NOTICE) · สัญญาอนุญาตใน [LICENSE](LICENSE)
+schema, pipeline, CI และ export ทุก format เป็นงานของ repo นี้และผู้ร่วมพัฒนา · นำไปใช้ต่อ กรุณาอ้างอิง [thai-province-data](https://github.com/kongvut/thai-province-data) — รายละเอียดใน [NOTICE](NOTICE) · สัญญาอนุญาตใน [LICENSE](LICENSE)
 
 ## History
 
