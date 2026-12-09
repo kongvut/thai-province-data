@@ -11,6 +11,7 @@
 > **v3** — schema แยก `name` ออกจาก `prefix` เป็น nested object (breaking change)
 > **v3.1** — `geography.name` เป็น nested `{th, en}` เช่นกัน (ทุก entity nested สอดคล้องกันแล้ว)
 > รายละเอียด + migration ที่ [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/kongvut/thai-province-data/releases) · shape เก่าคงอยู่ที่ [api/v2/](api/v2/) และ [formats-v2/](formats-v2/)
+> นำข้อมูลนี้ไปใช้ต่อ? กรุณาอ้างอิง [thai-province-data](https://github.com/kongvut/thai-province-data) — ดู [NOTICE](NOTICE)
 
 [![Demo cascade select จังหวัด → อำเภอ → ตำบล พร้อม postal code และ address ที่ resolve จาก API](docs/images/demo-cascade-select.png)](https://codesandbox.io/p/sandbox/thailand-province-demo-api-k3st7)
 
@@ -20,6 +21,7 @@
 
 ```
 AGENTS.md                   → project context for AI coding agents
+NOTICE                      → data lineage, attribution & terms
 api/latest/                → v3 nested JSON (primary)
 api/v2/                    → frozen v2 snapshot (legacy)
 api/v1/                    → frozen v1 (amphure/tambon naming)
@@ -221,6 +223,12 @@ python3 scripts/make.py
 - อ่าน [CONTRIBUTING.md](CONTRIBUTING.md) ก่อนเปิด PR
 - **ห้ามแก้** ไฟล์ใน `api/v1/`, `api/v2/`, `formats-v2/` (frozen legacy snapshots)
 - district/sub_district row ใหม่ต้องใส่ `prefix` ให้ถูกประเภท (เขต/แขวง สำหรับ กทม.; อำเภอ/ตำบล สำหรับต่างจังหวัด) — ดู rule ใน CONTRIBUTING.md
+
+## แหล่งที่มา
+
+ข้อมูลดิบมาจาก **กรมการปกครอง** (DOPA) และ **ไปรษณีย์ไทย** — เป็นข้อมูลทางการ
+
+schema, pipeline, CI และ export ทุก format เป็นงานของ Kongvut Sangkla · นำไปใช้ต่อ กรุณาอ้างอิง [thai-province-data](https://github.com/kongvut/thai-province-data) — รายละเอียดใน [NOTICE](NOTICE) · สัญญาอนุญาตใน [LICENSE](LICENSE)
 
 ## History
 

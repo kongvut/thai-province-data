@@ -4,7 +4,7 @@ Thanks for your interest in **thai-province-data** — a dataset of Thailand's p
 
 [ไทย](CONTRIBUTING.md) | English
 
-This is **open data** aggregated from official sources (Department of Provincial Administration, Thailand Post). Every PR needs a clear **reference** so the dataset stays trustworthy over time.
+This is **open data** aggregated from official sources (Department of Provincial Administration, Thailand Post). Every PR needs a clear **reference** so the dataset stays trustworthy over time. Lineage and terms of use → [NOTICE](NOTICE)
 
 ---
 

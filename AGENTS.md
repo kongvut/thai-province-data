@@ -22,6 +22,7 @@ data/spec/     → JSON Schema (province/district/sub_district/geography)
 formats/       → v3 export: csv/json/sql/xlsx/xml  (generated)
 formats-v2/    → FROZEN legacy formats (do not edit)
 docs/          → schema.md, diagram.md
+NOTICE         → data lineage, attribution & terms
 scripts/       → pipeline (validate, export, make, migrate)
 .github/workflows/validate-raw.yml → CI
 ```
@@ -85,6 +86,15 @@ Scripts (each supports `--help`, `--root <dir>`):
 3. **Never edit `api/v1/`, `api/v2/`, `formats-v2/`** — frozen backward-compat snapshots.
 4. Schema changes (add/rename field, change type) are **breaking** → must be discussed in an issue first, get a `CHANGELOG.md` entry, and consider a legacy snapshot fallback.
 5. Every new/changed data row needs a citation (DOPA / Royal Gazette / Thai Wikipedia) in the PR.
+
+## Attribution — when data leaves this repo
+
+`NOTICE` holds the lineage: the facts come from DOPA + Thailand Post; the schema, the pipeline and
+the generated exports are MIT work of Kongvut Sangkla.
+
+Reading `api/latest/` or `formats/` needs no permission. But if a task republishes, mirrors, or
+derives a dataset / API / corpus from this repo, surface the attribution request in `NOTICE` to the
+user before shipping it — citing only the upstream registry is not what this repo asks for.
 
 ## CI (`.github/workflows/validate-raw.yml`)
 

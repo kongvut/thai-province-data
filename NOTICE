@@ -1,0 +1,36 @@
+# NOTICE — thai-province-data
+
+## The data
+
+The factual content of this dataset — province, district and sub-district names,
+their official codes, and postal codes — comes from Thailand's official
+registries: the **กรมการปกครอง** (Department of Provincial Administration, DOPA)
+and **ไปรษณีย์ไทย** (Thailand Post). We treat these as public facts — they are
+official registry entries — and we collect them here so nobody has to scrape
+them again.
+
+## The schema, code and generated outputs
+
+The JSON Schema (`data/spec/`), the pipeline (`scripts/`), the CI workflow, the
+nested `name` / `prefix` schema design, and the generated exports (`formats/`,
+`api/`) are the work of Kongvut Sangkla and are released under the
+[MIT License](LICENSE). The MIT notice must be preserved in copies or
+substantial portions of that work.
+
+Rows added or corrected by contributors carry a citation to the official source
+in the pull request that introduced them — DOPA, the Royal Gazette, or Thai
+Wikipedia.
+
+## If you build on this
+
+If you publish a dataset, an API, or an application built on this data, please
+say where it came from — link to
+<https://github.com/kongvut/thai-province-data>, or cite DOPA and Thailand Post
+as the underlying sources.
+
+This is a request, not a legal obligation: the facts are public and the schema
+is a design anyone could have drawn. But the schema and the tooling are
+someone's work, and a link back costs nothing.
+
+This notice travels with the repository — check the repository for the current
+version.

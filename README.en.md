@@ -11,6 +11,7 @@ A dataset of **provinces / districts / sub-districts** of Thailand, distributed 
 > **v3** — schema separates `name` from `prefix` as nested objects (breaking change).
 > **v3.1** — `geography.name` is now nested `{th, en}` too (every entity is consistently nested).
 > Migration notes in [CHANGELOG.md](CHANGELOG.md) · [Releases](https://github.com/kongvut/thai-province-data/releases) · v2 shape preserved at [api/v2/](api/v2/) and [formats-v2/](formats-v2/)
+> Building on this data? Please cite [thai-province-data](https://github.com/kongvut/thai-province-data) — see [NOTICE](NOTICE)
 
 [![Cascade-select demo — province → district → sub-district with postal code and a resolved address](docs/images/demo-cascade-select.png)](https://codesandbox.io/p/sandbox/thailand-province-demo-api-k3st7)
 
@@ -20,6 +21,7 @@ A dataset of **provinces / districts / sub-districts** of Thailand, distributed 
 
 ```
 AGENTS.md                   → project context for AI coding agents
+NOTICE                      → data lineage, attribution & terms
 api/latest/                → v3 nested JSON (primary)
 api/v2/                    → frozen v2 snapshot (legacy)
 api/v1/                    → frozen v1 (amphure/tambon naming)
@@ -221,6 +223,12 @@ Per-script details: [scripts/readme.md](scripts/readme.md)
 - Read [CONTRIBUTING.en.md](CONTRIBUTING.en.md) before opening a PR
 - **Do not modify** files under `api/v1/`, `api/v2/`, `formats-v2/` — they are frozen legacy snapshots
 - New district / sub_district rows must set `prefix` correctly: Bangkok → `เขต`/`แขวง` (`Khet`/`Khwaeng`); other provinces → `อำเภอ`/`ตำบล` (`Amphoe`/`Tambon`). See the rules table in CONTRIBUTING.en.md
+
+## Data lineage
+
+The underlying data comes from official sources — **กรมการปกครอง** (DOPA) and **ไปรษณีย์ไทย** (Thailand Post)
+
+The schema, pipeline, CI and every format export are the work of Kongvut Sangkla. If you build on it, cite [thai-province-data](https://github.com/kongvut/thai-province-data) — details in [NOTICE](NOTICE) · licence in [LICENSE](LICENSE)
 
 ## History
 
